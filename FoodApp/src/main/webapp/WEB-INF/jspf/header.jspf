@@ -1,0 +1,25 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page import="com.foodapp.model.User" %>
+<% 
+    User loggedInUser = (User) session.getAttribute("user"); 
+%>
+<header>
+    <div class="app-title">
+        <a href="index.jsp">FoodApp</a>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="restaurants">Restaurants</a></li>
+            <% if (loggedInUser != null) { %>
+                <li><a href="cart">Cart</a></li>
+                <li><a href="orderHistory">Order History</a></li>
+                <li><a href="logout.jsp">Logout (<%= loggedInUser.getUsername() %>)</a></li>
+            <% } else { %>
+                <li><a href="login.jsp">Login</a></li>
+                <li><a href="register.jsp">Register</a></li>
+            <% } %>
+        </ul>
+    </nav>
+</header>
+<div class="main-content-wrapper"> <%-- Added a wrapper div for main content --%>
+    <!-- Main content will go here -->

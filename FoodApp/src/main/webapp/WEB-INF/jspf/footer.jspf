@@ -1,0 +1,5 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+</div> <%-- Closes the div.main-content-wrapper opened in header.jspf --%>
+<footer>
+    <p>&copy; <%= java.time.Year.now().getValue() %> FoodApp. All rights reserved.</p>
+</footer>

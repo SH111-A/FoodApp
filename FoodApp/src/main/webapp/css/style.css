@@ -1,0 +1,259 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef2f5; /* Light blue-gray background */
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure footer stays at bottom */
+}
+
+/* Main content wrapper */
+.main-content-wrapper { /* Renamed from div[style="padding: 20px;"] for clarity */
+    flex: 1; /* Allows content to take up available space */
+    max-width: 1200px; /* Limit content width */
+    margin: 20px auto; /* Center content */
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #2c3e50; /* Dark blue-gray */
+    border-bottom: 2px solid #a8dadc; /* Light blue border */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 15px;
+}
+
+/* Links */
+a {
+    color: #1a73e8; /* Google blue */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0d47a1; /* Darker blue on hover */
+    text-decoration: underline;
+}
+
+/* Forms */
+form {
+    background-color: #f8f9fa; /* Lighter background for forms */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 450px;
+    margin: 30px auto; /* Center the form */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between form elements */
+}
+
+form label {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="password"],
+form input[type="email"],
+form input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da; /* Light gray border */
+    border-radius: 6px;
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+    font-size: 16px;
+}
+
+form button[type="submit"],
+form input[type="submit"] {
+    background-color: #28a745; /* Green button */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Ensure button takes full width */
+}
+
+form button[type="submit"]:hover,
+form input[type="submit"]:hover {
+    background-color: #218838; /* Darker green on hover */
+}
+
+/* Lists (e.g., for restaurants or menu items) */
+ul {
+    list-style: none;
+    padding: 0;
+    display: grid; /* Use CSS Grid for responsive layout */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive columns */
+    gap: 25px; /* Space between grid items */
+}
+
+ul li {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+ul li:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Restaurant and Food Item Images */
+.restaurant-image, .fooditem-image {
+    width: 100%;
+    max-width: 280px; /* Max width for images within cards */
+    height: 180px; /* Fixed height for consistency */
+    object-fit: cover; /* Cover the area, crop if necessary */
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Tables (e.g., for order history or details) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden; /* Ensures rounded corners apply to table content */
+}
+
+table th, table td {
+    border: 1px solid #dee2e6; /* Light gray border */
+    padding: 15px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+table th {
+    background-color: #f1f3f5; /* Lighter header background */
+    color: #495057; /* Darker text */
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* Alternate row color */
+}
+
+table tbody tr:hover {
+    background-color: #e9ecef; /* Hover effect for rows */
+}
+
+/* Error messages */
+.error-message {
+    color: #dc3545; /* Red for errors */
+    background-color: #f8d7da; /* Light red background */
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Header and Footer styles */
+header {
+    background-color: #2c3e50; /* Dark blue-gray header */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+header .app-title a {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px; /* Space between nav items */
+}
+
+header nav ul li {
+    margin-left: 20px;
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+header nav ul li a {
+    color: #a8dadc; /* Light blue for nav links */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #e0f2f7; /* Lighter on hover */
+    text-decoration: none;
+}
+
+footer {
+    background-color: #2c3e50; /* Dark blue-gray footer */
+    color: #a8dadc;
+    padding: 20px;
+    text-align: center;
+    margin-top: auto; /* Pushes footer to the bottom */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Utility for text alignment */
+.text-center {
+    text-align: center;
+}
+
+/* Buttons for cart/checkout */
+button[type="submit"] {
+    /* Inherits general form button styles */
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+/* Specific styling for the "Back to" links at the bottom of pages */
+.back-links {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
